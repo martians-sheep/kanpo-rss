@@ -1,7 +1,357 @@
 {
   "version": 1,
-  "last_updated": "2026-12-09T19:33:05.116446+09:00",
+  "last_updated": "2026-12-10T22:50:57.451236+09:00",
   "issues": [
+    {
+      "date": "2026-12-10",
+      "gazette_type": "h",
+      "issue_number": 1846,
+      "issue_id": "20261210h01846",
+      "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460000f.html",
+      "title": "2026-12-10 本紙 第1846号",
+      "articles": [
+        {
+          "article_id": "20261210h01846:0002:0",
+          "title": "租税特別措置法施行規則の一部を改正する省令（財務六六）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460002f.html",
+          "section": "省令",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261210h01846:0002:1",
+          "title": "高等学校等就学支援金の支給に関する法律施行規則の一部を改正する省令（文部科学三三）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460002f.html",
+          "section": "省令",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261210h01846:0002:2",
+          "title": "パプアニューギニア独立国政府に対する贈与に関する日本国政府とパプアニューギニア独立国政府との間の交換公文の終了に関する口上書の交換に関する件（外務三八三）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460002f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261210h01846:0002:3",
+          "title": "パキスタン・イスラム共和国におけるポリオ撲滅計画のための贈与に関する日本国政府と国際連合児童基金との間の書簡の交換に関する件（同三八四）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460002f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261210h01846:0002:4",
+          "title": "円借款の供与に関する日本国政府とフィリピン共和国政府との間の書簡の交換に関する件（同三八五）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460002f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261210h01846:0003:0",
+          "title": "マダガスカル共和国政府に対する贈与に関する日本国政府とマダガスカル共和国政府との間の書簡の交換に関する件（同三八六）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460003f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 3
+        },
+        {
+          "article_id": "20261210h01846:0003:1",
+          "title": "食糧援助に関する日本国政府とガンビア共和国政府との間の書簡の交換に関する件（同三八七）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460003f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 3
+        },
+        {
+          "article_id": "20261210h01846:0003:2",
+          "title": "航空業務に関する日本国とカタル国との間の協定の付表の改正に関する書簡の交換に関する件（同三八八）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460003f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 3
+        },
+        {
+          "article_id": "20261210h01846:0004:0",
+          "title": "返納を命じた旅券を無効とする件（同三八九）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460004f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 4
+        },
+        {
+          "article_id": "20261210h01846:0004:1",
+          "title": "特定水産資源（さんま、まあじ、まいわし太平洋系群、まいわし対馬暖流系群、かたくちいわし対馬暖流系群、うるめいわし対馬暖流系群、かたくちいわし太平洋系群及びまだい日本海西部・東シナ海系群）に関する令和八管理年度における漁業法第十五条第一項各号に掲げる数量を公表する件の一部を変更する件（農林水産一八六五）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460004f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 4
+        },
+        {
+          "article_id": "20261210h01846:0005:0",
+          "title": "保安林の指定をする件（同一八六六～一八七一）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460005f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261210h01846:0005:1",
+          "title": "保安林の指定施業要件を変更する件（同一八七二～一八七九）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460005f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261210h01846:0007:0",
+          "title": "マンションの管理の適正化の推進に関する法律施行規則の規定に基づく登録実務講習実施機関の登録事項の変更の件（国土交通一四一九）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460007f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 7
+        },
+        {
+          "article_id": "20261210h01846:0007:1",
+          "title": "マンションの管理の適正化の推進に関する法律の規定に基づく登録講習機関の登録事項の変更の件（同一四二〇）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460007f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 7
+        },
+        {
+          "article_id": "20261210h01846:0007:2",
+          "title": "国会事項",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460007f.html",
+          "section": "国会事項",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 7
+        },
+        {
+          "article_id": "20261210h01846:0007:3",
+          "title": "内閣",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460007f.html",
+          "section": "人事異動",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 7
+        },
+        {
+          "article_id": "20261210h01846:0007:4",
+          "title": "公証人任免（法務省）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460007f.html",
+          "section": "官庁報告 / 法務",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 7
+        },
+        {
+          "article_id": "20261210h01846:0007:5",
+          "title": "最低賃金の改正決定に関する公示（岡山労働局最低賃金公示八）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460007f.html",
+          "section": "官庁報告 / 労働",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 7
+        },
+        {
+          "article_id": "20261210h01846:0008:0",
+          "title": "相続、公示催告、失踪、破産、特別清算、会社更生、再生、所有者不明関係",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460008f.html",
+          "section": "公告 / 諸事項 / 裁判所",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 8
+        },
+        {
+          "article_id": "20261210h01846:0029:0",
+          "title": "会社その他",
+          "url": "https://www.kanpo.go.jp/20261210/20261210h01846/20261210h018460029f.html",
+          "section": "公告 / 諸事項 / 会社その他",
+          "parent_issue_id": "20261210h01846",
+          "page_number": 29
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "gazette_type": "g",
+      "issue_number": 267,
+      "issue_id": "20261210g00267",
+      "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670000f.html",
+      "title": "2026-12-10 号外 第267号",
+      "articles": [
+        {
+          "article_id": "20261210g00267:0001:0",
+          "title": "経済産業省生産動態統計調査規則の一部を改正する省令（経済産業八七）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670001f.html",
+          "section": "省令",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 1
+        },
+        {
+          "article_id": "20261210g00267:0018:0",
+          "title": "南極地域の環境の保護に関する法律施行規則の一部を改正する省令（環境三〇）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670018f.html",
+          "section": "省令",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 18
+        },
+        {
+          "article_id": "20261210g00267:0044:0",
+          "title": "生産動態調査票の様式を定める件の一部を改正する告示（経済産業一五八）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670044f.html",
+          "section": "法規的告示",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 44
+        },
+        {
+          "article_id": "20261210g00267:0108:0",
+          "title": "電波法等の規定により伝搬障害防止区域を指定する件（総務四二四）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670108f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 108
+        },
+        {
+          "article_id": "20261210g00267:0109:0",
+          "title": "電波法等の規定により伝搬障害防止区域を指定する件等の一部を改正する件（同四二五）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670109f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 109
+        },
+        {
+          "article_id": "20261210g00267:0132:0",
+          "title": "肥料の登録の有効期間を更新した件（農林水産一八八〇）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670132f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 132
+        },
+        {
+          "article_id": "20261210g00267:0135:0",
+          "title": "生産業者及び輸入業者の名称及び住所の変更に係る届出があった件（同一八八一）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670135f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 135
+        },
+        {
+          "article_id": "20261210g00267:0135:1",
+          "title": "肥料の登録が失効した件（同一八八二）",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670135f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 135
+        },
+        {
+          "article_id": "20261210g00267:0136:0",
+          "title": "破産、免責、再生関係",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670136f.html",
+          "section": "公告 / 諸事項 / 裁判所",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 136
+        },
+        {
+          "article_id": "20261210g00267:0168:0",
+          "title": "西日本高速道路株式会社工事一部完了、司法書士名簿登録等関係",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670168f.html",
+          "section": "公告 / 諸事項 / 特殊法人等",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 168
+        },
+        {
+          "article_id": "20261210g00267:0168:1",
+          "title": "行旅死亡人、農業協同組合法第六十四条の二の届出関係",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670168f.html",
+          "section": "公告 / 諸事項 / 地方公共団体",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 168
+        },
+        {
+          "article_id": "20261210g00267:0169:0",
+          "title": "会社その他",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670169f.html",
+          "section": "公告 / 諸事項 / 会社その他",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 169
+        },
+        {
+          "article_id": "20261210g00267:0174:0",
+          "title": "会社決算公告",
+          "url": "https://www.kanpo.go.jp/20261210/20261210g00267/20261210g002670174f.html",
+          "section": "公告 / 諸事項 / 会社決算公告",
+          "parent_issue_id": "20261210g00267",
+          "page_number": 174
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "gazette_type": "c",
+      "issue_number": 228,
+      "issue_id": "20261210c00228",
+      "url": "https://www.kanpo.go.jp/20261210/20261210c00228/20261210c002280000f.html",
+      "title": "2026-12-10 政府調達 第228号",
+      "articles": [
+        {
+          "article_id": "20261210c00228:0001:0",
+          "title": "入札公告",
+          "url": "https://www.kanpo.go.jp/20261210/20261210c00228/20261210c002280001f.html",
+          "section": "入札公告",
+          "parent_issue_id": "20261210c00228",
+          "page_number": 1
+        },
+        {
+          "article_id": "20261210c00228:0022:0",
+          "title": "公募型競争入札方式に係る手続開始の公示（建築のためのサービスその他の技術的サービス（建設工事を除く））",
+          "url": "https://www.kanpo.go.jp/20261210/20261210c00228/20261210c002280022f.html",
+          "section": "入札公示",
+          "parent_issue_id": "20261210c00228",
+          "page_number": 22
+        },
+        {
+          "article_id": "20261210c00228:0023:0",
+          "title": "公募型プロポーザル方式に係る手続開始の公示",
+          "url": "https://www.kanpo.go.jp/20261210/20261210c00228/20261210c002280023f.html",
+          "section": "入札公示",
+          "parent_issue_id": "20261210c00228",
+          "page_number": 23
+        },
+        {
+          "article_id": "20261210c00228:0024:0",
+          "title": "意見招請に関する公示",
+          "url": "https://www.kanpo.go.jp/20261210/20261210c00228/20261210c002280024f.html",
+          "section": "招請",
+          "parent_issue_id": "20261210c00228",
+          "page_number": 24
+        },
+        {
+          "article_id": "20261210c00228:0024:1",
+          "title": "随意契約に関する公示",
+          "url": "https://www.kanpo.go.jp/20261210/20261210c00228/20261210c002280024f.html",
+          "section": "随意契約",
+          "parent_issue_id": "20261210c00228",
+          "page_number": 24
+        },
+        {
+          "article_id": "20261210c00228:0028:0",
+          "title": "随意契約に関する公示の取消",
+          "url": "https://www.kanpo.go.jp/20261210/20261210c00228/20261210c002280028f.html",
+          "section": "随意契約",
+          "parent_issue_id": "20261210c00228",
+          "page_number": 28
+        },
+        {
+          "article_id": "20261210c00228:0028:1",
+          "title": "落札者等の公示",
+          "url": "https://www.kanpo.go.jp/20261210/20261210c00228/20261210c002280028f.html",
+          "section": "落札",
+          "parent_issue_id": "20261210c00228",
+          "page_number": 28
+        }
+      ]
+    },
     {
       "date": "2026-12-09",
       "gazette_type": "h",
