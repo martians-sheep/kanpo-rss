@@ -1,7 +1,373 @@
 {
   "version": 1,
-  "last_updated": "2026-12-16T04:01:30.547107+09:00",
+  "last_updated": "2026-12-16T20:26:52.701985+09:00",
   "issues": [
+    {
+      "date": "2026-12-16",
+      "gazette_type": "h",
+      "issue_number": 1850,
+      "issue_id": "20261216h01850",
+      "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500000f.html",
+      "title": "2026-12-16 本紙 第1850号",
+      "articles": [
+        {
+          "article_id": "20261216h01850:0001:0",
+          "title": "感染症の予防及び感染症の患者に対する医療に関する法律施行規則の一部を改正する省令（厚生労働一六三）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500001f.html",
+          "section": "省令",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 1
+        },
+        {
+          "article_id": "20261216h01850:0001:1",
+          "title": "下水道法第四十条第二項の規定により地方環境局長に委任する権限を定める省令の一部を改正する省令（環境三一）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500001f.html",
+          "section": "省令",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 1
+        },
+        {
+          "article_id": "20261216h01850:0002:0",
+          "title": "下水道法第四十条第二項の規定により地方環境事務所長に委任する権限を定める省令の一部を改正する省令の一部を改正する省令（同三二）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500002f.html",
+          "section": "省令",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261216h01850:0002:1",
+          "title": "森林の間伐等の実施の促進に関する特別措置法に基づき特定母樹を指定した件（農林水産一八九八）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500002f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261216h01850:0002:2",
+          "title": "保安林の指定をする件（同一八九九～一九〇六）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500002f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261216h01850:0004:0",
+          "title": "砂防法第二条の土地を指定する件（国土交通一四三三～一四三六）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500004f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 4
+        },
+        {
+          "article_id": "20261216h01850:0005:0",
+          "title": "登録貨物軽自動車安全管理者講習機関の登録の件（同一四三七）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500005f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261216h01850:0005:1",
+          "title": "都市計画に関する件（東北地方整備局一一七、一一八）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500005f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261216h01850:0005:2",
+          "title": "道路に関する件（九州地方整備局一一七）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500005f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261216h01850:0005:3",
+          "title": "国会事項",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500005f.html",
+          "section": "国会事項",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261216h01850:0006:0",
+          "title": "叙位・叙勲",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500006f.html",
+          "section": "叙位・叙勲",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 6
+        },
+        {
+          "article_id": "20261216h01850:0006:1",
+          "title": "皇室事項",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500006f.html",
+          "section": "皇室事項",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 6
+        },
+        {
+          "article_id": "20261216h01850:0006:2",
+          "title": "最低賃金の改正決定に関する公示（岩手労働局最低賃金公示二～四、茨城同五）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500006f.html",
+          "section": "官庁報告 / 労働",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 6
+        },
+        {
+          "article_id": "20261216h01850:0007:0",
+          "title": "労働保険審査官及び労働保険審査会法第五条の規定に基づく関係労働者を代表する者の候補者の推薦について（厚生労働省）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500007f.html",
+          "section": "官庁報告 / 労働",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 7
+        },
+        {
+          "article_id": "20261216h01850:0007:1",
+          "title": "無差別大量殺人行為を行った団体の規制に関する法律所定の無差別大量殺人行為を行った団体の規制処分に対する同法第十条第一項の決定の件（公安審査委配六）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500007f.html",
+          "section": "官庁報告 / 労働",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 7
+        },
+        {
+          "article_id": "20261216h01850:0008:0",
+          "title": "公認会計士懲戒処分、証票無効、監査法人処分、所得税法第一八〇条の規定に該当しなくなった外国法人関係",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500008f.html",
+          "section": "公告 / 諸事項 / 官庁",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 8
+        },
+        {
+          "article_id": "20261216h01850:0009:0",
+          "title": "相続、公示催告、失踪、破産、免責、特別清算、再生、所有者不明関係",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500009f.html",
+          "section": "公告 / 諸事項 / 裁判所",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 9
+        },
+        {
+          "article_id": "20261216h01850:0030:0",
+          "title": "会社その他",
+          "url": "https://www.kanpo.go.jp/20261216/20261216h01850/20261216h018500030f.html",
+          "section": "公告 / 諸事項 / 会社その他",
+          "parent_issue_id": "20261216h01850",
+          "page_number": 30
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "gazette_type": "g",
+      "issue_number": 271,
+      "issue_id": "20261216g00271",
+      "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710000f.html",
+      "title": "2026-12-16 号外 第271号",
+      "articles": [
+        {
+          "article_id": "20261216g00271:0002:0",
+          "title": "独立行政法人エネルギー・金属鉱物資源機構法の一部を改正する法律（九四）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710002f.html",
+          "section": "法律",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 2
+        },
+        {
+          "article_id": "20261216g00271:0004:0",
+          "title": "豪雪地帯対策特別措置法の一部を改正する法律（九五）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710004f.html",
+          "section": "法律",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 4
+        },
+        {
+          "article_id": "20261216g00271:0004:1",
+          "title": "民法等の一部を改正する法律の一部の施行期日を定める政令（三七七）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710004f.html",
+          "section": "政令",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 4
+        },
+        {
+          "article_id": "20261216g00271:0004:2",
+          "title": "公益通報者保護法別表第八号の法律を定める政令の一部を改正する政令（三七八）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710004f.html",
+          "section": "政令",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 4
+        },
+        {
+          "article_id": "20261216g00271:0005:0",
+          "title": "労働者災害補償保険法等の一部を改正する法律の一部の施行期日を定める政令（三七九）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710005f.html",
+          "section": "政令",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261216g00271:0005:1",
+          "title": "労働者災害補償保険法等の一部を改正する法律の一部の施行に伴う関係政令の整理に関する政令（三八〇）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710005f.html",
+          "section": "政令",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261216g00271:0005:2",
+          "title": "地域における医療及び介護の総合的な確保の促進に関する法律施行令の一部を改正する政令（三八一）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710005f.html",
+          "section": "政令",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 5
+        },
+        {
+          "article_id": "20261216g00271:0006:0",
+          "title": "豪雪地帯対策特別措置法第十三条の四の四に規定する除排雪に要する経費を定める省令（総務一二八）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710006f.html",
+          "section": "省令",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 6
+        },
+        {
+          "article_id": "20261216g00271:0006:1",
+          "title": "冷凍保安規則等の一部を改正する省令（経済産業九二）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710006f.html",
+          "section": "省令",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 6
+        },
+        {
+          "article_id": "20261216g00271:0015:0",
+          "title": "令和八年度地方債同意等基準の一部を改正する件（総務四三〇）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710015f.html",
+          "section": "法規的告示",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 15
+        },
+        {
+          "article_id": "20261216g00271:0016:0",
+          "title": "令和八年度地方債充当率の一部を改正する件（同四三一）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710016f.html",
+          "section": "法規的告示",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 16
+        },
+        {
+          "article_id": "20261216g00271:0020:0",
+          "title": "内閣府設置法、デジタル庁設置法、防災庁設置法、復興庁設置法及び国家行政組織法の規定に基づき令和八年十一月二日現在の行政機関の組織を告示する件（内閣官房・内閣府・デジタル庁・防災庁・復興庁一）",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710020f.html",
+          "section": "その他告示",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 20
+        },
+        {
+          "article_id": "20261216g00271:0030:0",
+          "title": "破産、免責関係",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710030f.html",
+          "section": "公告 / 諸事項 / 裁判所",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 30
+        },
+        {
+          "article_id": "20261216g00271:0076:0",
+          "title": "公立学校共済組合役員の退職及び就職、国立研究開発法人防災科学技術研究所令和七事業年度財務諸表、公認会計士等の登録及び登録抹消、日本弁護士連合会懲戒処分関係",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710076f.html",
+          "section": "公告 / 諸事項 / 特殊法人等",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 76
+        },
+        {
+          "article_id": "20261216g00271:0083:0",
+          "title": "解散命令、教育職員免許状失効、無縁墳墓等改葬関係",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710083f.html",
+          "section": "公告 / 諸事項 / 地方公共団体",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 83
+        },
+        {
+          "article_id": "20261216g00271:0083:1",
+          "title": "会社その他",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710083f.html",
+          "section": "公告 / 諸事項 / 会社その他",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 83
+        },
+        {
+          "article_id": "20261216g00271:0094:0",
+          "title": "会社決算公告",
+          "url": "https://www.kanpo.go.jp/20261216/20261216g00271/20261216g002710094f.html",
+          "section": "公告 / 諸事項 / 会社決算公告",
+          "parent_issue_id": "20261216g00271",
+          "page_number": 94
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "gazette_type": "c",
+      "issue_number": 232,
+      "issue_id": "20261216c00232",
+      "url": "https://www.kanpo.go.jp/20261216/20261216c00232/20261216c002320000f.html",
+      "title": "2026-12-16 政府調達 第232号",
+      "articles": [
+        {
+          "article_id": "20261216c00232:0001:0",
+          "title": "入札公告",
+          "url": "https://www.kanpo.go.jp/20261216/20261216c00232/20261216c002320001f.html",
+          "section": "入札公告",
+          "parent_issue_id": "20261216c00232",
+          "page_number": 1
+        },
+        {
+          "article_id": "20261216c00232:0059:0",
+          "title": "公募型プロポーザル方式に係る手続開始の公示（建築のためのサービスその他の技術的サービス（建設工事を除く））",
+          "url": "https://www.kanpo.go.jp/20261216/20261216c00232/20261216c002320059f.html",
+          "section": "入札公示",
+          "parent_issue_id": "20261216c00232",
+          "page_number": 59
+        },
+        {
+          "article_id": "20261216c00232:0060:0",
+          "title": "公募型プロポーザル方式に係る手続開始の公示",
+          "url": "https://www.kanpo.go.jp/20261216/20261216c00232/20261216c002320060f.html",
+          "section": "入札公示",
+          "parent_issue_id": "20261216c00232",
+          "page_number": 60
+        },
+        {
+          "article_id": "20261216c00232:0061:0",
+          "title": "資料提供招請に関する公表",
+          "url": "https://www.kanpo.go.jp/20261216/20261216c00232/20261216c002320061f.html",
+          "section": "招請",
+          "parent_issue_id": "20261216c00232",
+          "page_number": 61
+        },
+        {
+          "article_id": "20261216c00232:0061:1",
+          "title": "意見招請に関する公示",
+          "url": "https://www.kanpo.go.jp/20261216/20261216c00232/20261216c002320061f.html",
+          "section": "招請",
+          "parent_issue_id": "20261216c00232",
+          "page_number": 61
+        },
+        {
+          "article_id": "20261216c00232:0063:0",
+          "title": "随意契約に関する公示",
+          "url": "https://www.kanpo.go.jp/20261216/20261216c00232/20261216c002320063f.html",
+          "section": "随意契約",
+          "parent_issue_id": "20261216c00232",
+          "page_number": 63
+        },
+        {
+          "article_id": "20261216c00232:0064:0",
+          "title": "落札者等の公示",
+          "url": "https://www.kanpo.go.jp/20261216/20261216c00232/20261216c002320064f.html",
+          "section": "落札",
+          "parent_issue_id": "20261216c00232",
+          "page_number": 64
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "gazette_type": "h",
